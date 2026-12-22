@@ -1,0 +1,8 @@
+{
+  "name": "Aetheria - Magic AI Writing Partner",
+  "description": "A distraction-free, intelligent writing workspace where AI acts as a true thought partner with proactive inline feedback, context-aware rewriting, and seamless iteration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
